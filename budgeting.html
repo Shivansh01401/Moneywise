@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budgeting - MoneyWise Teens</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="images/logo.jpg" alt="MoneyWise Logo">
+        <h1>MoneyWise Teens</h1>
+      </div>
+      <div class="user-profile">
+        <span>Hi, Alexa!</span>
+        <img src="images/user_img.jpg" alt="User Profile">
+      </div>
+    </header>
+
+    <div class="dashboard">
+      <aside class="sidebar">
+        <ul class="nav-menu">
+          <li><a href="index.html"><i class="fas fa-home"></i> Dashboard</a></li>
+          <li><a href="budgeting.html" class="active"><i class="fas fa-wallet"></i> Budgeting</a></li>
+          <li><a href="#"><i class="fas fa-piggy-bank"></i> Savings</a></li>
+          <li><a href="#"><i class="fas fa-chart-line"></i> Investing</a></li>
+          <li><a href="#"><i class="fas fa-graduation-cap"></i> Learn</a></li>
+          <li><a href="#"><i class="fas fa-gamepad"></i> Games</a></li>
+          <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <section class="section-title">
+          <h2>Weekly Budget Overview</h2>
+        </section>
+
+        <section class="budget-form">
+        <h2>Set Your Weekly Budget</h2>
+        <form id="budgetForm">
+            <input type="number" id="budgetAmount" placeholder="Enter total budget" required>
+            <button type="submit" class="btn">Set Budget</button>
+        </form>
+
+        <h3>Add Expense</h3>
+        <form id="expenseEntryForm">
+            <input type="text" id="expenseName" placeholder="Expense name" required>
+            <input type="number" id="expenseValue" placeholder="Amount" required>
+            <button type="submit" class="btn btn-outline">Add</button>
+        </form>
+        </section>
+
+        <section class="cards-container">
+          <div class="card">
+            <div class="card-header">
+              <h3>Total Budget</h3>
+              <i class="fas fa-wallet"></i>
+            </div>
+            <div class="card-body">
+              <p>$50.00</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Spent</h3>
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="card-body">
+              <p>$35.00</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Remaining</h3>
+              <i class="fas fa-coins"></i>
+            </div>
+            <div class="card-body">
+              <p>$15.00</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Expenses Breakdown</h2>
+          <ul class="activities">
+            <li class="activity-item">
+              <div class="activity-icon"><i class="fas fa-utensils"></i></div>
+              <div class="activity-details">
+                <div class="activity-title">Snacks</div>
+                <div class="activity-description">$10.00</div>
+              </div>
+              <div class="activity-time">2 days ago</div>
+            </li>
+            <li class="activity-item">
+              <div class="activity-icon"><i class="fas fa-film"></i></div>
+              <div class="activity-details">
+                <div class="activity-title">Movie Tickets</div>
+                <div class="activity-description">$25.00</div>
+              </div>
+              <div class="activity-time">1 day ago</div>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </div>
+  <footer>
+        <p>&copy; 2023 MoneyWise Teens. All rights reserved.</p>
+        <p>Follow us on 
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        </p>
+        <p>Contact us at <a href="mailto:support@moneywise.com">support@moneywise.com</a></p>
+    </footer>
+</body>
+</html>

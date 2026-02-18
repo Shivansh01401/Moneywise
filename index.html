@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyWise Teens - Financial Literacy App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">       
+</head>
+<body>   
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="images/logo.jpg" alt="MoneyWise Logo">
+                <h1>MoneyWise Teens</h1>
+            </div>
+            <div class="user-profile">
+                <span>Hi, Alexa!</span>
+                <img src="images/user_img.jpg" alt="User Profile">
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <aside class="sidebar">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="budgeting.html"><i class="fas fa-wallet"></i> Budgeting</a></li>
+                    <li><a href="#"><i class="fas fa-piggy-bank"></i> Savings</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> Investing</a></li>
+                    <li><a href="#"><i class="fas fa-graduation-cap"></i> Learn</a></li>
+                    <li><a href="#"><i class="fas fa-gamepad"></i> Games</a></li> 
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </aside>
+
+            <main class="main-content">
+                <section class="image-slider">
+                    <div class="slider">
+                        <img src="images/slide3.jpeg" class="slide active">
+                        <img src="images/slide2.jpg" class="slide">
+                        <img src="images/slide1.jpg" class="slide">
+                        <button class="prev">&#10094;</button>
+                        <button class="next">&#10095;</button>
+                    </div>
+                </section>
+
+                <section class="welcome-banner">
+                    <h2>Welcome back, Alexa!</h2>
+                    <p>You're making great progress on your financial goals. Keep it up!</p>
+                    <div class="icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                </section>
+
+                <section class="cards-container">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Savings Goal</h3>
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <div class="card-body">
+                            <p>New Gaming Console</p>
+                            <div class="progress-container">
+                                <div class="progress-bar" id="savings-progress"></div>
+                            </div>
+                            <p>$250 of $500 saved</p>
+                        </div>
+                        <a href="#" class="btn btn-outline" id="add-expense-btn">Add Money</a>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Weekly Budget</h3>
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <div class="card-body">
+                            <p>You've spent $35 of $50</p>
+                            <div class="progress-container">
+                                <div class="progress-bar" style="background-color: var(--warning);" id="budget-progress"></div>
+                            </div>
+                            <span class="badge badge-warning">$15 left</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Financial Quiz</h3>
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <div class="card-body">
+                            <p>Test your knowledge and earn badges!</p>
+                            <p>Last score: 80%</p>
+                            <span class="badge badge-primary">Novice Saver</span>
+                        </div>
+                        <a href="#" class="btn">Take Quiz</a>
+                    </div>
+                </section>
+
+                <h2 class="section-title">Recent Activities</h2>
+                <section class="activities">
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <div class="activity-details">
+                            <div class="activity-title">Allowance Received</div>
+                            <div class="activity-description">Weekly allowance from parents</div>
+                        </div>
+                        <div class="activity-time">2h ago</div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon" style="color: var(--danger);">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <div class="activity-details">
+                            <div class="activity-title">Shopping</div>
+                            <div class="activity-description">Bought new headphones</div>
+                        </div>
+                        <div class="activity-time">1d ago</div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon" style="color: var(--success);">
+                            <i class="fas fa-piggy-bank"></i>
+                        </div>
+                        <div class="activity-details">
+                            <div class="activity-title">Savings Deposit</div>
+                            <div class="activity-description">Added $20 to gaming console fund</div>
+                        </div>
+                        <div class="activity-time">2d ago</div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="activity-details">
+                            <div class="activity-title">Lesson Completed</div>
+                            <div class="activity-description">"Basics of Investing" lesson</div>
+                        </div>
+                        <div class="activity-time">3d ago</div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- Add Expense Modal -->
+    <div class="modal" id="expenseModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Add New Expense</h2>
+            <form id="expenseForm">
+                <div class="form-group">
+                    <label for="expenseName">Expense Name</label>
+                    <input type="text" id="expenseName" placeholder="e.g. Movie tickets" required>
+                </div>
+                <div class="form-group">
+                    <label for="expenseAmount">Amount</label> 
+                    <input type="number" id="expenseAmount" placeholder="0.00" step="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="expenseCategory">Category</label>
+                    <select id="expenseCategory" required>
+                        <option value="">Select a category</option>
+                        <option value="food">Food & Drinks</option> 
+                        <option value="entertainment">Entertainment</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="transport">Transportation</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="expenseDate">Date</label>
+                    <input type="date" id="expenseDate" required>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="cancelExpense">Cancel</button>
+                    <button type="submit" class="btn">Add Expense</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <footer>
+        <p>&copy; 2025 MoneyWise Teens. All rights reserved.</p>
+        <p>Follow us on 
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        </p>
+        <p>Contact us at <a href="mailto:support@moneywise.com">support@moneywise.com</a></p>
+    </footer>
+
+</body>
+</html>
